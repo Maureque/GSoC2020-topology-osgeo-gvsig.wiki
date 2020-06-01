@@ -11,7 +11,8 @@
    - [x] Approach the problem.
    - [x] Analyze data and classes.
    - [x] Algorithm design to solve the problem.
-   * The rule requires that the points in both datasets must be coincident, this rule is useful when the points must be aligned. Points in the input layer must be coincident with points in the coverage layer if this is not the case the error report is created.
+   * The rule requires that the 
+
 
        For this rule there are 
 
