@@ -7,12 +7,12 @@
 
 The suggested structure for the review of the documentation is the following:
 
-1. [New rules for the Topology Framework in gvSIG Desktop]()
-2. [Community Bonding Period (May 04th to May 31st)]()
+1. [New rules for the Topology Framework in gvSIG Desktop](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/1.-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop)
+2. [Community Bonding Period (May 04th to May 31st)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/2.-Community-Bonding-Period)
 
-3. [Topological Rule: Must be covered by boundary of]()
+3. [Topological Rule: Must be covered by boundary of](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/3.-Must-be-covered-by-boundary-of)
 
-    3a. [Report Week 1 (June 01st - June 07th)]()
+    3a. [Report Week 1 (June 01st - June 07th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/3a.-Report-Week-1-(June-01st-to-June-07th))
 
     3b. [Report Week 2 (June 08th - June 14th)]()
 
