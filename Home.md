@@ -14,7 +14,7 @@ The suggested structure for the review of the documentation is the following:
 
     3a. [Report Week 1 (June 01st - June 07th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/3a.-Report-Week-1-(June-01st-to-June-07th))
 
-    3b. [Report Week 2 (June 08th - June 14th)]()
+    3b. [Report Week 2 (June 08th - June 14th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/3b.-Report-Week-2-(June-08th---June-14th))
 
 4. [Topological Rule: Must not overlap with (Must not overlap line)]()
 
