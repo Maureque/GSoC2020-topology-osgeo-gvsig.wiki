@@ -1,8 +1,5 @@
 ## Welcome to **Google Summer of Code 2020** (GSoC) with OSGeo and gvSIG Association
       
-### [Página Wiki -]()
-### [Pagina Wiki -]()
-
 ### Project: **_Create new rules for the Topology Framework in gvSIG Desktop._**
 
 The suggested structure for the review of the documentation is the following:
