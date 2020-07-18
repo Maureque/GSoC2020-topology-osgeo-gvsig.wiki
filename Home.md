@@ -17,17 +17,17 @@ The suggested structure for the review of the documentation is the following:
 
     4a. [Report Week 3 (June 15th - June 21st)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/4a.-Report-Week-3-(June-15th---June-21st))
 
-    4b. [Report Week 4 (June 22nd - June 28th)]()
+    4b. [Report Week 4 (June 22nd - June 28th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/4b.-Report-Week-4-(June-22nd---June-28th))
 
-5. [Topological Rule: ]()
+5. [Topological Rule: Must not have gaps](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/5.-Must-not-have-gaps)
 
-    5a. [Report Week 5 ()]()
+    5a. [Report Week 5 (June 29th to July 05th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/5a.-Report-week-5-(June-29th-to-July-05th))
 
-    5b. [Report Week 6 ()]()
+    5b. [Report Week 6 (July 06th to July 12nd)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/5b.-Report-Week-6-(July-06th-to-July-12nd))
 
-6. [Topological Rule: ]()
+6. [Topological Rule:  Must be inside (line)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/6.-Must-be-inside-(line))
 
-    6a. [Report Week 7 ()]()
+    6a. [Report Week 7 (July 13rd to July 19th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/6a.-Report-Week-7-(July-13rd-to-July-19th))
 
     6b. [Report Week 8 ()]()
 
