@@ -2,6 +2,11 @@
       
 ### Project: **_Create new rules for the Topology Framework in gvSIG Desktop._**
 
+### _Automate tasks and Ensure Information Quality instead of spending our time doing what a machine._
+
+[Link to the work done in GSoC 2019](https://github.com/Maureque/gvsig-gsoc2019-topology/wiki)
+
+### Work GSoC 2020.
 The suggested structure for the review of the documentation is the following:
 
 1. [New rules for the Topology Framework in gvSIG Desktop](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/1.-New-rules-for-the-Topology-Framework-in-gvSIG-Desktop)
