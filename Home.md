@@ -42,8 +42,9 @@ The suggested structure for the review of the documentation is the following:
 
    7b. [Report Week 10 (August 03rd to August 09th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/7b.-Report-Week-10-(August-03rd-to-August-09th))
 
-8. [Final Report]()
+8. [Topological Rule: Must not intersect with (line)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/8.-Topological-Rule:-Must-not-intersect-with-(line))
 
     8a. [Report Week 11 ()]()
 
     8b. [Report Week 12 ()]()
+9. [Final Report]()
