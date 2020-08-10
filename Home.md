@@ -47,4 +47,4 @@ The suggested structure for the review of the documentation is the following:
     8a. [Report Week 11 (August 10th to August 16th)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/8a.-Report-Week-11-(August-10th-to-August-16th))
 
     8b. [Report Week 12 (August 17th to August 23rd)](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/8b.-Report-Week-12-(August-17th-to-August-23rd))
-9. [Final Report]()
+9. [Final Report](https://github.com/Maureque/GSoC2020-topology-osgeo-gvsig/wiki/9.-Final-Report)
