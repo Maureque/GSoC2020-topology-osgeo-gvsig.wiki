@@ -1,5 +1,8 @@
 ## Welcome to **Google Summer of Code 2020** (GSoC) with OSGeo and gvSIG Association
       
+### [Introducción del proyecto en Español](https://github.com/Maureque/GSoC_2020-HablaHispana)
+### [Presentazione del progetto in Italiano](https://github.com/Maureque/GSoC_2020-Italiano)
+     
 ### Project: **_Create new rules for the Topology Framework in gvSIG Desktop._**
 
 ### _Automate tasks and Ensure Information Quality instead of spending our time doing what a machine._
